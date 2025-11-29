@@ -1,9 +1,9 @@
 // Array con diferentes precios para la comparación (ejemplo en COP)
 const preciosComparacion = [
     { nombre: 'Precio Actual', precio: 0 }, 
-    { nombre: 'Primax', precio: 4332 },
-    { nombre: 'Terpel', precio: 4329 },
-    { nombre: 'Texaco', precio: 4345 }
+    { nombre: 'Primax', precio: 4400 },
+    { nombre: 'Terpel', precio: 4300 },
+    { nombre: 'Texaco', precio: 4390 }
 ];
 
 // Función de formato de moneda

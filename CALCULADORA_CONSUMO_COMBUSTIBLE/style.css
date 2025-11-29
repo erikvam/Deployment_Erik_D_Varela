@@ -1,8 +1,8 @@
 :root {
     --color-bg-dark: #121212;      /* Fondo principal */
     --color-card-dark: #1F1F1F;    /* Fondo de tarjetas/contenedor */
-    --color-primary: #BB86FC;      /* Morado claro (Acento principal) */
-    --color-secondary: #03DAC6;    /* Cian (Acento secundario/Éxito) */
+    --color-primary: #912b4d;      /* Vino tinto (Acento principal) */
+    --color-secondary: #ad05e0;    /* morado claro (Acento secundario/Éxito) */
     --color-text-light: #E0E0E0;   /* Texto principal */
     --color-text-dim: #9C9C9C;     /* Texto tenue/Etiquetas */
     --border-radius: 6px;
